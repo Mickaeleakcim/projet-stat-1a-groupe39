@@ -16,3 +16,5 @@ numeros <- loto |>
 
 numeros |>
   arrange(derniere_sortie)
+
+file.rename(from="ensai_logo[1].png", to="ensai_logo.png")
